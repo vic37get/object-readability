@@ -34,6 +34,3 @@ docker run -d --env-file=.env --restart always -p 5002:5002 --name object-readab
 
 A API fica disponível na porta 5002.
 
-## Autor
-
-Victor Ribeiro da Silva. Contato pelo [LinkedIn](https://www.linkedin.com/in/victor-ribeiro-silvaa) e pelo [Hugging Face](https://huggingface.co/vic35get).
